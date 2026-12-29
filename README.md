@@ -3,8 +3,8 @@
 </a>
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-rdhamlnn.vercel.app-FF6A3D?style=flat-square&labelColor=0B0B0F&logo=vercel&logoColor=white)](https://rdhamlnn.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-in%2Fmuhammadridhamaulana-FF6A3D?style=flat-square&labelColor=0B0B0F&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiByeD0iNCIgZmlsbD0iI0ZGRkZGRiIvPjxyZWN0IHg9IjMiIHk9IjMiIHdpZHRoPSIxOCIgaGVpZ2h0PSIxOCIgcng9IjMiIGZpbGw9IiMwQjBCMEYiLz48dGV4dCB4PSIxMiIgeT0iMTciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI0ZGRkZGRiI%2BaW48L3RleHQ%2BPC9zdmc%2B&logoColor=white)](https://www.linkedin.com/in/muhammadridhamaulana)
-[![Instagram](https://img.shields.io/badge/INSTAGRAM-@rdhamlnn-FF6A3D?style=flat-square&labelColor=0B0B0F&logo=instagram&logoColor=white)](https://www.instagram.com/rdhamlnn/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-muhammadridhamaulana-FF6A3D?style=flat-square&labelColor=0B0B0F&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiByeD0iNCIgZmlsbD0iI0ZGRkZGRiIvPjxyZWN0IHg9IjMiIHk9IjMiIHdpZHRoPSIxOCIgaGVpZ2h0PSIxOCIgcng9IjMiIGZpbGw9IiMwQjBCMEYiLz48dGV4dCB4PSIxMiIgeT0iMTciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI0ZGRkZGRiI%2BaW48L3RleHQ%2BPC9zdmc%2B&logoColor=white)](https://www.linkedin.com/in/muhammadridhamaulana)
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-rdhamlnn-FF6A3D?style=flat-square&labelColor=0B0B0F&logo=instagram&logoColor=white)](https://www.instagram.com/rdhamlnn/)
 [![Email](https://img.shields.io/badge/EMAIL-fzridhaa@gmail.com-FF6A3D?style=flat-square&labelColor=0B0B0F&logo=gmail&logoColor=white)](mailto:fzridhaa@gmail.com)
 
 ## About
@@ -13,8 +13,8 @@ I'm a web developer and database engineer based in Banjarmasin, Indonesia. I bui
 applications end to end — schema first, then API, then interface — mostly with
 Laravel, Next.js and MySQL.
 
-- **Currently** — building **WorkEase** (Laravel) and **EmotionSense AI** (FastAPI + Next.js)
-- **Exploring** — applied NLP for Indonesian text
+Currently exploring applied NLP for Indonesian text — building **EmotionSenseAI**
+(FastAPI + Next.js) for student digital diaries.
 
 ## Tech Stack
 
