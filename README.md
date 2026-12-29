@@ -11,37 +11,35 @@
 
 I'm a web developer and database engineer based in Banjarmasin, Indonesia. I build
 applications end to end — schema first, then API, then interface — mostly with
-Laravel, Next.js and MySQL.
-
-Currently exploring applied NLP for Indonesian text — building **EmotionSenseAI**
-(FastAPI + Next.js) for student digital diaries.
+Laravel, Next.js and MySQL. Currently building **WorkEase** (Laravel) and
+**EmotionSenseAI** (FastAPI + Next.js), while exploring applied NLP for Indonesian text.
 
 ## Tech Stack
 
 **Backend**
 
-![PHP](https://img.shields.io/badge/PHP-18181B?style=flat-square&logo=php&logoColor=FF8A62)
-![Laravel](https://img.shields.io/badge/Laravel-18181B?style=flat-square&logo=laravel&logoColor=FF8A62)
-![MySQL](https://img.shields.io/badge/MySQL-18181B?style=flat-square&logo=mysql&logoColor=FF8A62)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18181B?style=flat-square&logo=postgresql&logoColor=FF8A62)
-![Python](https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python&logoColor=FF8A62)
-![FastAPI](https://img.shields.io/badge/FastAPI-18181B?style=flat-square&logo=fastapi&logoColor=FF8A62)
-![C++](https://img.shields.io/badge/C++-18181B?style=flat-square&logo=cplusplus&logoColor=FF8A62)
+![PHP](https://img.shields.io/badge/PHP-18181B?style=flat-square&logo=php&logoColor=FFB199)
+![Laravel](https://img.shields.io/badge/Laravel-18181B?style=flat-square&logo=laravel&logoColor=FFB199)
+![MySQL](https://img.shields.io/badge/MySQL-18181B?style=flat-square&logo=mysql&logoColor=FFB199)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18181B?style=flat-square&logo=postgresql&logoColor=FFB199)
+![Python](https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python&logoColor=FFB199)
+![FastAPI](https://img.shields.io/badge/FastAPI-18181B?style=flat-square&logo=fastapi&logoColor=FFB199)
+![C++](https://img.shields.io/badge/C++-18181B?style=flat-square&logo=cplusplus&logoColor=FFB199)
 
 **Frontend**
 
-![JavaScript](https://img.shields.io/badge/JavaScript-18181B?style=flat-square&logo=javascript&logoColor=FF8A62)
-![TypeScript](https://img.shields.io/badge/TypeScript-18181B?style=flat-square&logo=typescript&logoColor=FF8A62)
-![Next.js](https://img.shields.io/badge/Next.js-18181B?style=flat-square&logo=nextdotjs&logoColor=FF8A62)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-18181B?style=flat-square&logo=tailwindcss&logoColor=FF8A62)
-![SCSS](https://img.shields.io/badge/SCSS-18181B?style=flat-square&logo=sass&logoColor=FF8A62)
-![HTML5](https://img.shields.io/badge/HTML5-18181B?style=flat-square&logo=html5&logoColor=FF8A62)
-![CSS3](https://img.shields.io/badge/CSS3-18181B?style=flat-square&logo=css&logoColor=FF8A62)
+![JavaScript](https://img.shields.io/badge/JavaScript-18181B?style=flat-square&logo=javascript&logoColor=FFB199)
+![TypeScript](https://img.shields.io/badge/TypeScript-18181B?style=flat-square&logo=typescript&logoColor=FFB199)
+![Next.js](https://img.shields.io/badge/Next.js-18181B?style=flat-square&logo=nextdotjs&logoColor=FFB199)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-18181B?style=flat-square&logo=tailwindcss&logoColor=FFB199)
+![SCSS](https://img.shields.io/badge/SCSS-18181B?style=flat-square&logo=sass&logoColor=FFB199)
+![HTML5](https://img.shields.io/badge/HTML5-18181B?style=flat-square&logo=html5&logoColor=FFB199)
+![CSS3](https://img.shields.io/badge/CSS3-18181B?style=flat-square&logo=css&logoColor=FFB199)
 
 **Tools**
 
-![Git](https://img.shields.io/badge/Git-18181B?style=flat-square&logo=git&logoColor=FF8A62)
-![Figma](https://img.shields.io/badge/Figma-18181B?style=flat-square&logo=figma&logoColor=FF8A62)
+![Git](https://img.shields.io/badge/Git-18181B?style=flat-square&logo=git&logoColor=FFB199)
+![Figma](https://img.shields.io/badge/Figma-18181B?style=flat-square&logo=figma&logoColor=FFB199)
 
 ## Projects
 
