@@ -11,8 +11,8 @@
 
 I'm a web developer and database engineer based in Banjarmasin, Indonesia. I build
 applications end to end — schema first, then API, then interface — mostly with
-Laravel, Next.js and MySQL. Currently building **WorkEase** (Laravel) and
-**EmotionSenseAI** (FastAPI + Next.js), while exploring applied NLP for Indonesian text.
+Laravel, Next.js and MySQL. Currently building **WorkEase** (Laravel) and exploring
+applied NLP for Indonesian text with FastAPI + Next.js.
 
 ## Tech Stack
 
