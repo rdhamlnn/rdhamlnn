@@ -11,31 +11,35 @@
 
 I'm a web developer and database engineer from Banjarmasin, Indonesia. I build
 applications end to end — schema first, then API, then interface — mostly with
-Laravel, Next.js and MySQL. Currently studying D3 Teknik Informatika at Politeknik
-Negeri Banjarmasin.
+Laravel, Next.js and MySQL.
 
-- **Building** — WorkEase (Laravel) and EmotionSense AI (FastAPI + Next.js)
-- **Studying** — D3 Teknik Informatika, Politeknik Negeri Banjarmasin
-- **Exploring** — applied NLP for Indonesian text
+Currently building **WorkEase** (Laravel) and **EmotionSense AI** (FastAPI + Next.js),
+and exploring applied NLP for Indonesian text.
 
 ## Tech Stack
 
-- **Backend** — `PHP` `Laravel` `MySQL` `PostgreSQL` `Python` `C++`
-- **Frontend** — `JavaScript` `TypeScript` `Next.js` `Tailwind CSS` `SCSS` `HTML` `CSS`
-- **Tools** — `Git` `Figma`
+- **Backend** — PHP, Laravel, MySQL, PostgreSQL, Python, C++
+- **Frontend** — JavaScript, TypeScript, Next.js, Tailwind CSS, SCSS, HTML, CSS
+- **Tools** — Git, Figma
 
 ## Projects
 
-| repo | what it is | stack |
-| --- | --- | --- |
-| [`workease`](https://github.com/rdhamlnn/workease) | work-order & maintenance management for plant operations — approvals, purchasing, logistics | `Laravel` `Livewire` `Filament` `MySQL` |
-| [`workeasekce`](https://github.com/rdhamlnn/workeasekce) | mechanic daily reports & spare-part usage, with role-based access | `Laravel` `Blade` `SCSS` `MySQL` |
-| [`EmosiKlasifikasi`](https://github.com/rdhamlnn/EmosiKlasifikasi) | Indonesian emotion classification — TF-IDF + Naive Bayes/SVM + Next.js dashboard | `Python` `Jupyter` `Next.js` |
-| [`kce_mechanic`](https://github.com/rdhamlnn/kce_mechanic) | workshop portal — daily repair reports, spare-part stock, Excel/PDF export | `PHP` `MySQL` `Dompdf` |
-| [`portofolio`](https://github.com/rdhamlnn/portofolio) | personal website → [rdhamlnn.vercel.app](https://rdhamlnn.vercel.app) | `Next.js` `TypeScript` `Tailwind` |
-| [`SIAP-Project`](https://github.com/rdhamlnn/SIAP-Project) | academic information system (collaboration) | `Laravel` `Blade` `MySQL` |
-| `EmotionSenseAI` *(private)* | emotion classification for student digital diaries — FastAPI + Complement Naive Bayes, Next.js | `FastAPI` `Python` `Next.js` |
-| `SisirSungai` *(private)* | flood-warning PWA for Banjarmasin — Smart City Ideathon 2026 | `JavaScript` |
+- **[WorkEase](https://github.com/rdhamlnn/workease)** — work-order & maintenance management for plant operations: approvals, purchasing, logistics.<br>
+  _Laravel · Livewire · Filament · MySQL_
+- **[workeasekce](https://github.com/rdhamlnn/workeasekce)** — mechanic daily reports & spare-part usage, with role-based access.<br>
+  _Laravel · Blade · SCSS · MySQL_
+- **[EmosiKlasifikasi](https://github.com/rdhamlnn/EmosiKlasifikasi)** — Indonesian emotion classification: TF-IDF + Naive Bayes/SVM with a Next.js dashboard.<br>
+  _Python · Jupyter · Next.js_
+- **[kce_mechanic](https://github.com/rdhamlnn/kce_mechanic)** — workshop portal: daily repair reports, spare-part stock, Excel/PDF export.<br>
+  _PHP · MySQL · Dompdf_
+- **[portofolio](https://github.com/rdhamlnn/portofolio)** — personal website at [rdhamlnn.vercel.app](https://rdhamlnn.vercel.app).<br>
+  _Next.js · TypeScript · Tailwind_
+- **[SIAP-Project](https://github.com/rdhamlnn/SIAP-Project)** — academic information system (collaboration).<br>
+  _Laravel · Blade · MySQL_
+- **EmotionSenseAI** *(private)* — emotion classification for student digital diaries: FastAPI + Complement Naive Bayes, Next.js.<br>
+  _FastAPI · Python · Next.js_
+- **SisirSungai** *(private)* — flood-warning PWA for Banjarmasin, Smart City Ideathon 2026.<br>
+  _JavaScript_
 
 <details>
 <summary>Other repositories</summary>
