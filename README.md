@@ -32,14 +32,14 @@ and exploring applied NLP for Indonesian text.
   _Python · Jupyter · Next.js_
 - **[kce_mechanic](https://github.com/rdhamlnn/kce_mechanic)** — workshop portal: daily repair reports, spare-part stock, Excel/PDF export.<br>
   _PHP · MySQL · Dompdf_
-- **[portofolio](https://github.com/rdhamlnn/portofolio)** — personal website at [rdhamlnn.vercel.app](https://rdhamlnn.vercel.app).<br>
+- **[Portfolio](https://rdhamlnn.vercel.app)** — personal website ([source](https://github.com/rdhamlnn/portofolio)).<br>
   _Next.js · TypeScript · Tailwind_
 - **[SIAP-Project](https://github.com/rdhamlnn/SIAP-Project)** — academic information system (collaboration).<br>
   _Laravel · Blade · MySQL_
-- **EmotionSenseAI** *(private)* — emotion classification for student digital diaries: FastAPI + Complement Naive Bayes, Next.js.<br>
-  _FastAPI · Python · Next.js_
-- **SisirSungai** *(private)* — flood-warning PWA for Banjarmasin, Smart City Ideathon 2026.<br>
-  _JavaScript_
+- **EmotionSenseAI** — emotion classification for student digital diaries: FastAPI + Complement Naive Bayes, Next.js.<br>
+  _FastAPI · Python · Next.js · private_
+- **SisirSungai** — flood-warning PWA for Banjarmasin, Smart City Ideathon 2026.<br>
+  _JavaScript · private_
 
 <details>
 <summary>Other repositories</summary>
