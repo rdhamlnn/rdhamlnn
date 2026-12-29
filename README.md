@@ -2,10 +2,10 @@
   <img src="assets/banner.svg" alt="Muhammad Ridha Maulana — Web Developer & Database Engineer" width="100%">
 </a>
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-rdhamlnn.vercel.app-FF6A3D?style=for-the-badge&labelColor=0B0B0F&logo=vercel&logoColor=white)](https://rdhamlnn.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Muhammad_Ridha_Maulana-FF6A3D?style=for-the-badge&labelColor=0B0B0F&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammadridhamaulana)
-[![Instagram](https://img.shields.io/badge/INSTAGRAM-@rdhamlnn-FF6A3D?style=for-the-badge&labelColor=0B0B0F&logo=instagram&logoColor=white)](https://www.instagram.com/rdhamlnn/)
-[![Email](https://img.shields.io/badge/EMAIL-fzridhaa@gmail.com-FF6A3D?style=for-the-badge&labelColor=0B0B0F&logo=gmail&logoColor=white)](mailto:fzridhaa@gmail.com)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-rdhamlnn.vercel.app-FF6A3D?style=flat-square&labelColor=0B0B0F&logo=vercel&logoColor=white)](https://rdhamlnn.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-in%2Fmuhammadridhamaulana-FF6A3D?style=flat-square&labelColor=0B0B0F&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiByeD0iNCIgZmlsbD0iI0ZGRkZGRiIvPjxyZWN0IHg9IjMiIHk9IjMiIHdpZHRoPSIxOCIgaGVpZ2h0PSIxOCIgcng9IjMiIGZpbGw9IiMwQjBCMEYiLz48dGV4dCB4PSIxMiIgeT0iMTciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI0ZGRkZGRiI%2BaW48L3RleHQ%2BPC9zdmc%2B&logoColor=white)](https://www.linkedin.com/in/muhammadridhamaulana)
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-@rdhamlnn-FF6A3D?style=flat-square&labelColor=0B0B0F&logo=instagram&logoColor=white)](https://www.instagram.com/rdhamlnn/)
+[![Email](https://img.shields.io/badge/EMAIL-fzridhaa@gmail.com-FF6A3D?style=flat-square&labelColor=0B0B0F&logo=gmail&logoColor=white)](mailto:fzridhaa@gmail.com)
 
 ## About
 
@@ -15,7 +15,6 @@ Laravel, Next.js and MySQL.
 
 - **Currently** — building **WorkEase** (Laravel) and **EmotionSense AI** (FastAPI + Next.js)
 - **Exploring** — applied NLP for Indonesian text
-- **Education** — D3 Teknik Informatika, Politeknik Negeri Banjarmasin
 
 ## Tech Stack
 
@@ -37,26 +36,12 @@ Laravel, Next.js and MySQL.
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-18181B?style=flat-square&logo=tailwindcss&logoColor=FF8A62)
 ![SCSS](https://img.shields.io/badge/SCSS-18181B?style=flat-square&logo=sass&logoColor=FF8A62)
 ![HTML5](https://img.shields.io/badge/HTML5-18181B?style=flat-square&logo=html5&logoColor=FF8A62)
-![CSS3](https://img.shields.io/badge/CSS3-18181B?style=flat-square&logo=css3&logoColor=FF8A62)
+![CSS3](https://img.shields.io/badge/CSS3-18181B?style=flat-square&logo=css&logoColor=FF8A62)
 
 **Tools**
 
 ![Git](https://img.shields.io/badge/Git-18181B?style=flat-square&logo=git&logoColor=FF8A62)
 ![Figma](https://img.shields.io/badge/Figma-18181B?style=flat-square&logo=figma&logoColor=FF8A62)
-
-## Activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://activity-graph.vercel.app/graph?username=rdhamlnn&bg_color=0B0B0F&color=A1A1AA&line=FF6A3D&point=FFB199&area=true&area_color=2A1712&hide_border=true&radius=12">
-  <source media="(prefers-color-scheme: light)" srcset="https://activity-graph.vercel.app/graph?username=rdhamlnn&bg_color=FFFFFF&color=52525B&line=FF6A3D&point=FF6A3D&area=true&area_color=FFE4D9&hide_border=true&radius=12">
-  <img alt="GitHub activity graph" src="https://activity-graph.vercel.app/graph?username=rdhamlnn&bg_color=0B0B0F&color=A1A1AA&line=FF6A3D&point=FFB199&area=true&area_color=2A1712&hide_border=true&radius=12" width="100%">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=rdhamlnn&background=0B0B0F&border=2A1712&stroke=2A1712&ring=FF6A3D&fire=FF8A62&currStreakNum=FAFAFA&currStreakLabel=A1A1AA&sideNums=FAFAFA&sideLabels=A1A1AA&dates=6B7280">
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=rdhamlnn&background=FFFFFF&border=FFE4D9&stroke=FFE4D9&ring=FF6A3D&fire=FF6A3D&currStreakNum=18181B&currStreakLabel=52525B&sideNums=18181B&sideLabels=52525B&dates=A1A1AA">
-  <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=rdhamlnn&background=0B0B0F&border=2A1712&stroke=2A1712&ring=FF6A3D&fire=FF8A62&currStreakNum=FAFAFA&currStreakLabel=A1A1AA&sideNums=FAFAFA&sideLabels=A1A1AA&dates=6B7280">
-</picture>
 
 ## Projects
 
