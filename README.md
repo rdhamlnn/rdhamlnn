@@ -1,28 +1,40 @@
-<h1 align="center">Muhammad Ridha Maulana</h1>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rdhamlnn/rdhamlnn/main/assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rdhamlnn/rdhamlnn/main/assets/banner-light.svg">
+    <img src="https://raw.githubusercontent.com/rdhamlnn/rdhamlnn/main/assets/banner-light.svg" alt="Muhammad Ridha Maulana — Web Developer & Database Engineer" width="100%">
+  </picture>
+</p>
 
 <p align="center">
-  <b>Web Developer &amp; Database Engineer</b><br>
-  D3 Teknik Informatika &middot; Politeknik Negeri Banjarmasin &middot; Banjarmasin, Indonesia
+  <a href="https://rdhamlnn.vercel.app"><img src="https://img.shields.io/badge/Portfolio-rdhamlnn.vercel.app-0d1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="mailto:fzridhaa@gmail.com"><img src="https://img.shields.io/badge/Email-fzridhaa%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="https://komarev.com/ghpvc/?username=rdhamlnn&style=for-the-badge&color=58a6ff&label=Profile+views" alt="Profile views">
 </p>
 
 ## About Me
 
-- 🎓 Studying **D3 Teknik Informatika** at Politeknik Negeri Banjarmasin
-- 💻 Building web applications end-to-end: database schema, API, and interface
-- 🧩 Working mainly with **Laravel**, **Next.js**, and **MySQL**
-- 🌱 Also exploring **applied NLP** for Indonesian text
-- 📫 Open to freelance projects & collaboration — see my [portfolio](https://rdhamlnn.vercel.app)
+- 🎓 **D3 Teknik Informatika** — Politeknik Negeri Banjarmasin
+- 💻 Building web applications end-to-end: **database schema → API → UI**
+- 🧩 Main stack: **Laravel · Next.js · MySQL**
+- 🌱 Exploring **applied NLP** for Indonesian text (EmotionSense AI)
+- 📫 Open to freelance and collaboration — [rdhamlnn.vercel.app](https://rdhamlnn.vercel.app)
 
 ## Featured Projects
 
-- **[WorkEase KCE](https://github.com/rdhamlnn/workeasekce)** — Laravel app for mechanic daily reports and spare-part usage, with role-based access. `Laravel · Blade · SCSS · MySQL`
-- **[EmotionSense AI](https://github.com/rdhamlnn/EmosiKlasifikasi)** — Indonesian text emotion classification (TF-IDF + Naive Bayes) with a Next.js dashboard for monitoring patient diary entries. `Next.js · TypeScript · Jupyter · Python`
-- **[WorkEase](https://github.com/rdhamlnn/workease)** — Work-order & maintenance management system for plant operations: approvals, reports, purchasing, logistics. `Laravel · Livewire · Filament · MySQL`
-- **[KCE Mechanic](https://github.com/rdhamlnn/kce_mechanic)** — Native PHP + MySQL workshop portal: daily repair reports, spare-part stock, Excel/PDF export. `PHP · MySQL · PhpSpreadsheet · DomPDF`
-- **[Portfolio](https://github.com/rdhamlnn/portofolio)** — Personal portfolio website, live at [rdhamlnn.vercel.app](https://rdhamlnn.vercel.app). `Next.js · TypeScript · Tailwind CSS`
-- **[SIAP Project](https://github.com/rdhamlnn/SIAP-Project)** — Academic information system (Laravel + Blade), collaboration fork.
+| Project | Description | Stack |
+| --- | --- | --- |
+| **[WorkEase](https://github.com/rdhamlnn/workease)** | Work-order & maintenance management system: approvals, reports, purchasing, logistics | `Laravel` `Livewire` `Filament` `MySQL` |
+| **[WorkEase KCE](https://github.com/rdhamlnn/workeasekce)** | Mechanic daily reports & spare-part usage with role-based access | `Laravel` `Blade` `SCSS` `MySQL` |
+| **[EmotionSense AI](https://github.com/rdhamlnn/EmosiKlasifikasi)** | Indonesian text emotion classification — TF-IDF + Naive Bayes/SVM notebook + Next.js monitoring dashboard | `Next.js` `TypeScript` `Jupyter` `Python` |
+| **[KCE Mechanic](https://github.com/rdhamlnn/kce_mechanic)** | Workshop portal: daily repair reports, spare-part stock, Excel/PDF export | `PHP` `MySQL` `DomPDF` |
+| **[Portfolio](https://github.com/rdhamlnn/portofolio)** | Personal site — live at [rdhamlnn.vercel.app](https://rdhamlnn.vercel.app) | `Next.js` `TypeScript` `Tailwind` |
+| **[SIAP Project](https://github.com/rdhamlnn/SIAP-Project)** | Academic information system (collaboration) | `Laravel` `Blade` `MySQL` |
 
-## Tech Stack
+<details open>
+<summary><b>🛠️ Tech Stack</b></summary>
+
+<br>
 
 **Backend**
 
@@ -52,8 +64,43 @@
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 
-## Contact
+</details>
 
-[![Email](https://img.shields.io/badge/Email-fzridhaa@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:fzridhaa@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-rdhamlnn.vercel.app-000000?style=flat-square&logo=vercel&logoColor=white)](https://rdhamlnn.vercel.app)
-[![GitHub](https://img.shields.io/badge/GitHub-rdhamlnn-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/rdhamlnn)
+<details open>
+<summary><b>📊 GitHub Stats</b></summary>
+
+<br>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rdhamlnn&theme=tokyonight" alt="Profile details" width="85%">
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rdhamlnn&theme=tokyonight" alt="Repos per language" width="49%">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=rdhamlnn&theme=tokyonight" alt="Most commit language" width="49%">
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=rdhamlnn&theme=tokyonight&hide_border=true" alt="GitHub streak">
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rdhamlnn&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph" width="100%">
+</p>
+
+</details>
+
+<details open>
+<summary><b>🐍 Contribution Graph</b></summary>
+
+<br>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rdhamlnn/rdhamlnn/output/snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rdhamlnn/rdhamlnn/output/snake.svg">
+    <img src="https://raw.githubusercontent.com/rdhamlnn/rdhamlnn/output/snake.svg" alt="Contribution snake" width="100%">
+  </picture>
+</p>
+
+</details>

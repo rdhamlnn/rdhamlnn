@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Muhammad Ridha Maulana — Web Developer &amp; Database Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.55" stop-color="#eef5ff"/>
+      <stop offset="1" stop-color="#ffffff"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#0969da"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0969da"/>
+      <stop offset="0.5" stop-color="#8250df"/>
+      <stop offset="1" stop-color="#1a7f37"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#d0d7de" stroke-width="1"/>
+    </pattern>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="42"/>
+    </filter>
+    <clipPath id="frame">
+      <rect width="1200" height="320" rx="24"/>
+    </clipPath>
+    <clipPath id="typeClip">
+      <rect x="72" y="186" width="0" height="32">
+        <animate attributeName="width" from="0" to="404" begin="0.8s" dur="1.5s" fill="freeze"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#grid)" opacity="0.55"/>
+
+    <circle cx="200" cy="90" r="130" fill="#0969da" opacity="0.14" filter="url(#blur)">
+      <animate attributeName="cy" values="90;130;90" dur="9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1010" cy="260" r="150" fill="#8250df" opacity="0.12" filter="url(#blur)">
+      <animate attributeName="cy" values="260;210;260" dur="11s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="620" cy="330" r="110" fill="#1a7f37" opacity="0.10" filter="url(#blur)">
+      <animate attributeName="cx" values="620;700;620" dur="13s" repeatCount="indefinite"/>
+    </circle>
+
+    <text x="72" y="152" font-family="Helvetica, Arial, sans-serif" font-size="46" font-weight="700" fill="url(#nameGrad)" letter-spacing="-0.5">Muhammad Ridha Maulana</text>
+
+    <g clip-path="url(#typeClip)">
+      <text x="72" y="208" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" fill="#1f2328">Web Developer &amp; Database Engineer</text>
+    </g>
+    <rect x="72" y="190" width="11" height="24" rx="2" fill="#0969da">
+      <animate attributeName="x" from="72" to="473" begin="0.8s" dur="1.5s" fill="freeze"/>
+      <animate attributeName="opacity" values="1;0;1" dur="1.1s" begin="2.4s" repeatCount="indefinite"/>
+    </rect>
+
+    <text x="72" y="252" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#57606a">D3 Teknik Informatika &#183; Politeknik Negeri Banjarmasin &#183; Banjarmasin, Indonesia</text>
+
+    <rect x="730" y="72" width="398" height="176" rx="16" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+    <circle cx="756" cy="98" r="6" fill="#ff5f56"/>
+    <circle cx="778" cy="98" r="6" fill="#ffbd2e"/>
+    <circle cx="800" cy="98" r="6" fill="#27c93f"/>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16">
+      <text x="756" y="140" fill="#57606a">$ whoami</text>
+      <text x="756" y="170" fill="#0969da">&gt; ridha &#183; web developer</text>
+      <text x="756" y="200" fill="#57606a">$ stack</text>
+      <text x="756" y="230" fill="#0969da">&gt; laravel &#183; nextjs &#183; mysql</text>
+      <rect x="991" y="216" width="9" height="18" rx="1.5" fill="#0969da">
+        <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <rect x="0" y="296" width="1200" height="4" fill="url(#accent)" opacity="0.9">
+      <animate attributeName="opacity" values="0.9;0.45;0.9" dur="4s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
