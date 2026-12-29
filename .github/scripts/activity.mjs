@@ -1,5 +1,5 @@
-// Generates assets/activity-{dark,light}.svg — a contribution heatmap in the
-// profile's own palette, built from the public contributions calendar.
+// Generates assets/activity-{dark,light}.svg — a minimal 53-week contribution
+// sparkline in the profile's palette, built from the public contributions calendar.
 // Runs in GitHub Actions with the default GITHUB_TOKEN (public data only).
 
 import { writeFile } from "node:fs/promises";
@@ -12,7 +12,7 @@ const query = `query($login: String!) {
     contributionsCollection {
       contributionCalendar {
         totalContributions
-        weeks { contributionDays { date contributionCount weekday } }
+        weeks { contributionDays { date contributionCount } }
       }
     }
   }
@@ -50,85 +50,70 @@ for (const d of days) {
   if (run > longest) longest = run;
 }
 
-const CELL = 12, GAP = 3, PITCH = 15;
-const GRID_X = 34, GRID_Y = 30;
-const W = 1120, H = 196;
+const weekly = weeks.map((w) => w.contributionDays.reduce((s, d) => s + d.contributionCount, 0));
+const maxWeek = Math.max(1, ...weekly);
 
-const level = (c) => (c === 0 ? 0 : c <= 2 ? 1 : c <= 5 ? 2 : c <= 9 ? 3 : 4);
+const W = 1120;
+const H = 150;
+const BASE = 104;
+const MAXH = 70;
+const PITCH = 10;
+const BARW = 6;
+const MONTHS = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"];
+
+const fmt = (date) => `${MONTHS[Number(date.slice(5, 7)) - 1]} ${date.slice(0, 4)}`;
 
 const PALETTES = {
   dark: {
-    style: "github-dark",
-    empty: "#161b22",
-    levels: ["#0d3319", "#1b6a31", "#2ea043", "#7ee787"],
-    text: "#e6edf3",
-    muted: "#8b949e",
-    accent: "#7ee787",
+    text: "#fafafa",
+    muted: "#a1a1aa",
+    dim: "#71717a",
+    hair: "#232329",
+    empty: "#27272d",
+    accent: "#ff6a3d",
   },
   light: {
-    style: "github-light",
-    empty: "#ebedf0",
-    levels: ["#9be9a8", "#40c463", "#30a14e", "#216e39"],
-    text: "#1f2328",
-    muted: "#57606a",
-    accent: "#1a7f37",
+    text: "#09090b",
+    muted: "#52525b",
+    dim: "#a1a1aa",
+    hair: "#e4e4e7",
+    empty: "#e4e4e7",
+    accent: "#e5481f",
   },
 };
 
-const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+const MONO = "ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace";
+const SANS = "'Segoe UI', Roboto, Helvetica, Arial, sans-serif";
 
-function svg(pal) {
-  let cells = "";
-  const monthLabels = [];
-  let lastMonth = -1;
-  weeks.forEach((w, col) => {
-    const m = Number(w.contributionDays[0].date.slice(5, 7)) - 1;
-    if (m !== lastMonth && col > 0) {
-      if (col < weeks.length - 1) monthLabels.push([col, MONTHS[m]]);
-      lastMonth = m;
-    } else if (col === 0) {
-      lastMonth = m;
-    }
-    for (const d of w.contributionDays) {
-      const x = GRID_X + col * PITCH;
-      const y = GRID_Y + d.weekday * PITCH;
-      const lv = level(d.contributionCount);
-      const fill = lv === 0 ? pal.empty : pal.levels[lv - 1];
-      cells += `<rect x="${x}" y="${y}" width="${CELL}" height="${CELL}" rx="3" fill="${fill}" style="animation:pop .35s ease both;animation-delay:${(col * 0.012).toFixed(2)}s"/>`;
-    }
-  });
-  const months = monthLabels
-    .map(([col, name]) => `<text x="${GRID_X + col * PITCH}" y="20" font-size="11" fill="${pal.muted}">${name}</text>`)
-    .join("");
-  const weekdays = [
-    [1, "Mon"],
-    [3, "Wed"],
-    [5, "Fri"],
-  ]
-    .map(([row, name]) => `<text x="2" y="${GRID_Y + row * PITCH + 10}" font-size="10.5" fill="${pal.muted}">${name}</text>`)
+function svg(p) {
+  const bars = weekly
+    .map((c, col) => {
+      const h = c === 0 ? 3 : Math.max(6, Math.round((c / maxWeek) * MAXH));
+      const x = col * PITCH;
+      const y = BASE - h;
+      const fill = c === 0 ? p.empty : p.accent;
+      const begin = (0.15 + col * 0.012).toFixed(2);
+      return `<rect x="${x}" y="${BASE}" width="${BARW}" height="0" rx="2" fill="${fill}"><animate attributeName="height" from="0" to="${h}" dur="0.45s" begin="${begin}s" fill="freeze"/><animate attributeName="y" from="${BASE}" to="${y}" dur="0.45s" begin="${begin}s" fill="freeze"/></rect>`;
+    })
     .join("");
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="GitHub contributions: ${cal.totalContributions} in the last year">
-  <style>
-    text{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace}
-    .num{font-family:Helvetica, Arial, sans-serif;font-weight:700}
-    @keyframes pop{from{opacity:0}to{opacity:1}}
-    .fade{animation:pop .5s ease both;animation-delay:.3s}
-  </style>
-  <g>
-${months}
-${weekdays}
-${cells}
-  </g>
-  <g class="fade">
-    <text x="872" y="44" font-size="12.5" fill="${pal.muted}">contributions &#183; last 12 months</text>
-    <text x="872" y="100" font-size="46" class="num" fill="${pal.text}">${cal.totalContributions}</text>
-    <text x="872" y="136" font-size="12" fill="${pal.muted}">current streak</text>
-    <text x="872" y="164" font-size="22" class="num" fill="${pal.accent}">${current} ${current === 1 ? "day" : "days"}</text>
-    <text x="992" y="136" font-size="12" fill="${pal.muted}">longest streak</text>
-    <text x="992" y="164" font-size="22" class="num" fill="${pal.accent}">${longest} ${longest === 1 ? "day" : "days"}</text>
-    <text x="872" y="186" font-size="11" fill="${pal.muted}">updated daily by GitHub Actions</text>
-  </g>
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="GitHub contributions: ${cal.totalContributions} in the last 12 months">
+  <style>text{font-family:${MONO}}</style>
+  <line x1="0" y1="${BASE}" x2="${weeks.length * PITCH - 4}" y2="${BASE}" stroke="${p.hair}" stroke-width="1"/>
+  ${bars}
+  <text x="0" y="130" font-size="11" fill="${p.dim}">${fmt(days[0].date)}</text>
+  <text x="${weeks.length * PITCH - 4}" y="130" text-anchor="end" font-size="11" fill="${p.dim}">${fmt(days[days.length - 1].date)}</text>
+
+  <text x="640" y="40" font-size="12" fill="${p.muted}">contributions</text>
+  <text x="640" y="92" font-family="${SANS}" font-size="46" font-weight="700" fill="${p.text}">${cal.totalContributions}</text>
+
+  <text x="820" y="40" font-size="12" fill="${p.muted}">current streak</text>
+  <text x="820" y="84" font-family="${SANS}" font-size="24" font-weight="700" fill="${p.text}">${current} ${current === 1 ? "day" : "days"}</text>
+
+  <text x="968" y="40" font-size="12" fill="${p.muted}">longest streak</text>
+  <text x="968" y="84" font-family="${SANS}" font-size="24" font-weight="700" fill="${p.text}">${longest} ${longest === 1 ? "day" : "days"}</text>
+
+  <text x="640" y="128" font-size="11" fill="${p.dim}">synced daily via github actions</text>
 </svg>
 `;
 }
